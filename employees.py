@@ -15,3 +15,6 @@ for i in range(n):
 
 print("Sorted Names:", names)
 print("Sorted Experience:", experience)
+
+# Second Code: 
+# https://strada-passo-sera.lexn8.chatgpt.site/
